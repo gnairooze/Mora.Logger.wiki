@@ -10,7 +10,8 @@ To use it just follow the following steps:
 
     c. Entity Framework
 
-2. Follow the following sample code
+2. In the executing application config file add a connection string named "LoggerDB".
+3. Follow the following sample code
 
 `
 
