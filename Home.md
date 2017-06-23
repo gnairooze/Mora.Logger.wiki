@@ -2,7 +2,9 @@ Welcome to the Mora.Logger wiki!
 
 It is a simple logger.
 To use it just follow the following steps:
-1. Reference the following DLLs:
+1. Download the recent release file [MsSqlLogger](https://github.com/gnairooze/Mora.Logger/raw/master/Releases/Mora.Logger.MsSqlLogger.1.0.7z) 
+2. Run the SQL script in the release package to create logger table.
+3. Reference the following DLLs:
 
     a. ILogger
 
@@ -10,8 +12,8 @@ To use it just follow the following steps:
 
     c. Entity Framework
 
-2. In the executing application config file add a connection string named "LoggerDB".
-3. Follow the following sample code
+4. In the executing application config file add a connection string named "LoggerDB" and add the connection string to the database that you created the logger table in it.
+5. Follow the following sample code
 
 `
 
